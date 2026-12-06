@@ -8,4 +8,4 @@ automáticamente de plugin (Java o Scala) según lo que mide del texto.
 - Problema y requisitos: [`adaptive-system/docs/problema-y-requisitos.md`](adaptive-system/docs/problema-y-requisitos.md)
 - Diagrama de clases: [`adaptive-system/docs/diagrams/clases.md`](adaptive-system/docs/diagrams/clases.md)
 
-**Integrante:** (tu nombre)
+**Integrante:** Reynaldo Amador Tapia Callacondo

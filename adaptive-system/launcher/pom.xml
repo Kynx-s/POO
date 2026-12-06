@@ -33,6 +33,11 @@
             <version>${project.version}</version>
             <scope>runtime</scope>
         </dependency>
+          <dependency>
+        <groupId>pe.edu.utp.adaptive</groupId>
+        <artifactId>persistence</artifactId>
+        <version>${project.version}</version>
+    </dependency>
     </dependencies>
 
     <build>

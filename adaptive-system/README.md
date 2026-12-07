@@ -3,7 +3,6 @@
 Aplicación Java que procesa documentos de texto y **cambia automáticamente de plugin**
 (Java o Scala) según lo que mide del documento. Proyecto final de POO.
 
-**Integrantes:** (completar)
 
 ## Cómo funciona
 
